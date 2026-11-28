@@ -1,0 +1,20 @@
+{
+  "name": "onegtmlab-gtm_tool_finder",
+  "version": "1.0.0",
+  "author": "OneGTMLab",
+  "summary": "Puppet functions that search the OneGTMLab GTM tool directory through the free GTM Tool Finder API.",
+  "license": "MIT",
+  "source": "https://github.com/jaizendra-netizen/puppet-gtm_tool_finder",
+  "project_page": "https://www.onegtmlab.dev/tool-directory",
+  "issues_url": "https://github.com/jaizendra-netizen/puppet-gtm_tool_finder/issues",
+  "dependencies": [],
+  "requirements": [
+    { "name": "puppet", "version_requirement": ">= 7.0.0 < 9.0.0" }
+  ],
+  "operatingsystem_support": [
+    { "operatingsystem": "RedHat", "operatingsystemrelease": ["8", "9"] },
+    { "operatingsystem": "Debian", "operatingsystemrelease": ["11", "12"] },
+    { "operatingsystem": "Ubuntu", "operatingsystemrelease": ["22.04", "24.04"] }
+  ],
+  "tags": ["gtm", "sales", "api", "directory", "functions"]
+}
